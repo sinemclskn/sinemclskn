@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./cat.svg" width="130" />
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=580&lines=Hi%2C+I'm+Sinem+%F0%9F%91%8B;Computer+Engineering+Student;Exploring+Cybersecurity+%26+Software;Always+Learning+%26+Building)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sinemclskn&label=Profile+Views&color=9d4edd&style=flat-square)
